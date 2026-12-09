@@ -6,7 +6,7 @@
 
     <groupId>mc.ajneb97</groupId>
     <artifactId>MineChess</artifactId>
-    <version>2.13.2</version>
+    <version>2.14.1</version>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
@@ -37,7 +37,7 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>26.1.2.build.69-stable</version>
+            <version>26.3.build.272-stable</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
